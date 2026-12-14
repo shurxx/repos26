@@ -42,3 +42,6 @@ int main()
 		printf("sum");
 	}return 0;
 }
+
+
+//измен2//
